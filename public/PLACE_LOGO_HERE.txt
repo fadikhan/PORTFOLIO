@@ -1,0 +1,21 @@
+LOGO SETUP INSTRUCTIONS
+========================
+
+Please place your logo image in this folder with the name: logo.png
+
+Steps:
+1. Save your "faddzilla.png" image
+2. Rename it to "logo.png"
+3. Place it in this folder: portfolio-supabase-kiro/public/
+4. Delete this instruction file
+
+The logo will automatically appear in the navbar!
+
+Current location needed:
+portfolio-supabase-kiro/public/logo.png
+
+Recommended specs:
+- Format: PNG (with transparency)
+- Width: 400-600px
+- Height: 100-150px
+- File size: Under 100KB

@@ -1,0 +1,261 @@
+================================================================================
+                    PORTFOLIO PERSONAL INFORMATION
+================================================================================
+
+Fill in your details below and I'll update your portfolio website accordingly.
+
+================================================================================
+BASIC INFORMATION
+================================================================================
+
+Full Name: 
+Professional Title/Role: (e.g., Full Stack Developer, UI/UX Designer)
+Location: (e.g., New York, USA)
+Email: 
+Phone: (optional)
+Website: (optional)
+
+
+================================================================================
+SOCIAL MEDIA LINKS
+================================================================================
+
+LinkedIn: 
+GitHub: 
+Twitter/X: 
+Instagram: 
+Behance: (for designers)
+Dribbble: (for designers)
+Other: 
+
+
+================================================================================
+ABOUT ME / BIO
+================================================================================
+
+Write a brief introduction about yourself (2-3 paragraphs):
+
+[Your bio here - talk about your background, what you do, your passion, etc.]
+
+
+
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+
+A short tagline or summary (1-2 sentences):
+
+[Your professional summary here]
+
+
+
+
+================================================================================
+SKILLS & EXPERTISE
+================================================================================
+
+List your main skills/technologies (comma-separated):
+
+Technical Skills: (e.g., React, Node.js, Python, AWS, etc.)
+
+
+Soft Skills: (e.g., Team Leadership, Problem Solving, etc.)
+
+
+Tools: (e.g., Figma, VS Code, Docker, etc.)
+
+
+
+
+================================================================================
+WORK EXPERIENCE
+================================================================================
+
+Experience 1:
+-----------
+Job Title: 
+Company: 
+Duration: (e.g., Jan 2020 - Present)
+Location: 
+Description: 
+[What you did, achievements, responsibilities]
+
+
+Key Achievements:
+- 
+- 
+- 
+
+
+Experience 2:
+-----------
+Job Title: 
+Company: 
+Duration: 
+Location: 
+Description: 
+
+
+Key Achievements:
+- 
+- 
+
+
+[Add more experiences as needed]
+
+
+================================================================================
+EDUCATION
+================================================================================
+
+Degree 1:
+--------
+Degree: (e.g., Bachelor of Science in Computer Science)
+Institution: 
+Year: (e.g., 2016 - 2020)
+Location: 
+Additional Info: (GPA, honors, etc.)
+
+
+Degree 2:
+--------
+Degree: 
+Institution: 
+Year: 
+Location: 
+Additional Info: 
+
+
+================================================================================
+CERTIFICATIONS
+================================================================================
+
+1. Certification Name - Issuing Organization (Year)
+2. 
+3. 
+
+
+================================================================================
+PROJECTS (For Homepage Featured Projects)
+================================================================================
+
+Project 1:
+---------
+Title: 
+Role: (e.g., Lead Developer, UI Designer)
+Description: (2-3 sentences about the project)
+
+
+Technologies Used: (comma-separated)
+
+
+Project URL: (if available)
+GitHub URL: (if available)
+Cover Image URL: (or describe the image you want)
+
+
+Project 2:
+---------
+Title: 
+Role: 
+Description: 
+
+
+Technologies Used: 
+
+
+Project URL: 
+GitHub URL: 
+Cover Image URL: 
+
+
+[Add more projects as needed - recommend 3-6 featured projects]
+
+
+================================================================================
+SERVICES / WHAT I OFFER
+================================================================================
+
+Service 1:
+---------
+Title: (e.g., Web Development)
+Description: 
+
+
+Service 2:
+---------
+Title: 
+Description: 
+
+
+Service 3:
+---------
+Title: 
+Description: 
+
+
+================================================================================
+TESTIMONIALS (Optional)
+================================================================================
+
+Testimonial 1:
+-------------
+Quote: 
+Client Name: 
+Client Title/Company: 
+
+
+Testimonial 2:
+-------------
+Quote: 
+Client Name: 
+Client Title/Company: 
+
+
+================================================================================
+ADDITIONAL INFORMATION
+================================================================================
+
+Years of Experience: 
+
+Languages Spoken: 
+
+Availability: (e.g., Available for freelance, Open to opportunities)
+
+Preferred Work Type: (e.g., Remote, Hybrid, On-site)
+
+Interests/Hobbies: 
+
+
+================================================================================
+BRANDING & DESIGN PREFERENCES
+================================================================================
+
+Preferred Color Scheme: (e.g., Blue and Orange, Dark Mode, Minimalist)
+
+Brand Personality: (e.g., Professional, Creative, Modern, Playful)
+
+Any specific design requests: 
+
+
+================================================================================
+CALL TO ACTION
+================================================================================
+
+What action do you want visitors to take?
+(e.g., "Let's work together", "Hire me", "Get in touch", "Download my resume")
+
+
+
+
+================================================================================
+NOTES
+================================================================================
+
+Any additional information or special requests:
+
+
+
+
+================================================================================
